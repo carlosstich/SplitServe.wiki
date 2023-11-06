@@ -19,19 +19,13 @@
 
 ## 3. Payment Management 
 
-  * Create a payment to address a pending expense.
+  * Create a payment to address a pending expense or propose a service as an alternative form of payment.
   * Access all pending and resolved payments.
+  * Alter the specifics of a proposed service before approval.
   * Delete their own payments.
 
-## 4. Service Management 
 
-  * Propose a service as an alternative form of payment for an expense.
-  * Access all proposed and received services.
-  * Alter the specifics of a proposed service before approval.
-  * Withdraw a proposed service prior to approval.
-
-
-## 5. Comment Management 
+## 4. Comment Management 
 
   * Append comments to an associated expense.
   * Access all comments pertaining to an expense.
